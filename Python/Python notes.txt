@@ -1,0 +1,14 @@
+#  Whenever we copy a mutable object using "=", no new object is formed rather they share the same memory.
+ADD	                                                             REMOVE
+append{adds element in last}	                             pop{removes the last element}
+insert(index,value){adds element in index given}	     pop(index){removes the value on given index}
+extend{adds a list to another list}	                     remove{removes a value} + (del{removes the variable},clear{empties the list}-->not used often
+
+
+# Through indexing we can access each element in a list(also modify it).
+
+sort --> sort the list   [a.sort()] 
+sorted(lst) --> gives another sorted lst
+
+reverse() --> reverses the list  [a.reverse()]
+reversed(lst) --> gives object
